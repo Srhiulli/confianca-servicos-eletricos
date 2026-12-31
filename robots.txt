@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://confianca-servicos-eletricos.vercel.app/sitemap.xml
